@@ -6,6 +6,14 @@ AI-powered language enhancement Android app offering grammar correction in Arabi
 
 **Graduation Project | Grade: A+**
 
+Part of **[Alpha AI](https://github.com/alpha-ai-gec)**, a graduation project at the Faculty of Computers and Artificial Intelligence, Benha University (2023–2024).
+
+| Repository | Contents |
+|---|---|
+| **alpha-ai-mobile** (this one) | Android app |
+| [alpha-ai-models](https://github.com/alpha-ai-gec/alpha-ai-models) | Training notebooks, results and the released T5 model |
+| [alpha-ai-docs](https://github.com/alpha-ai-gec/alpha-ai-docs) | Thesis, poster, presentations, UML and the [demo video](https://github.com/alpha-ai-gec/alpha-ai-docs/releases/tag/v1.0.0) |
+
 ---
 
 ## Overview
@@ -147,6 +155,14 @@ The build fails when a rule marked "build" is broken.
 
 ---
 
+## Team
+
+Mahmoud Saad Mohamed Ahmed · Mohamed Yehia Amin Ali · Fady Awad Saber Motir · Mahmoud Sameh Abd El-Aal Osman · Aisha Tarek Abdelhamed Abdelfatah · Dai Elsayed Abdul Tawab Gad · Mariam Nasser Ahmed Zaki · Madona Samy Fekry Hanna
+
+Supervised by **Dr. Ibrahim Zaghloul** and **Eng. Hossam Fakher**.
+
+---
+
 ## License
 
-This project was developed as a graduation project for Benha University.
+Released under the [MIT License](LICENSE). Developed as a graduation project for Benha University.
